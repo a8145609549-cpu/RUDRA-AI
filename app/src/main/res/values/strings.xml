@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Rudra AI</string>
+    <string name="cd_rudra_logo">Rudra AI logo</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_stop_generation">Stop response</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_stop_listening">Stop listening</string>
+    <string name="cd_new_chat">Start new chat</string>
+    <string name="cd_copy_message">Copy message</string>
+    <string name="cd_language_toggle">Switch language</string>
+    <string name="cd_dismiss_error">Dismiss error</string>
+    <string name="voice_permission_rationale">Microphone permission is required for voice input.</string>
+    <string name="voice_not_available">Voice recognition is not available on this device.</string>
+</resources>
